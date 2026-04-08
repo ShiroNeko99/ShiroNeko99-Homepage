@@ -14,6 +14,7 @@ import Footer from "./components/Footer";
 import { Link } from "react-router-dom";
 import { useTranslation, Trans } from "react-i18next";
 import { useEffect } from "react";
+import abouthImage from './assets/about-image.jpg';
 
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
@@ -103,7 +104,7 @@ function App() {
             className="relative w-full max-w-[500px] lg:mx-auto"
           >
             <img
-              src="src/assets/about-image.jpg"
+              src={abouthImage}
               className="w-full aspect-square md:w-146 md:h-146 rounded-[32px] md:rounded-[48px] object-cover"
               alt="Profile"
             />

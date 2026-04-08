@@ -2,6 +2,7 @@ import { IoCodeSlash } from "react-icons/io5";
 import { motion } from "motion/react";
 import { CiMail } from "react-icons/ci";
 import { FaDiscord, FaInstagram } from "react-icons/fa6";
+import cherrySvg from "../assets/cherry-blossom.svg"
 
 const Footer = () => {
   const containerVariants = {
@@ -47,7 +48,7 @@ const Footer = () => {
           }}
           className="w-7 h-7 flex-shrink-0 flex items-center justify-center rounded-full bg-linear-to-br from-primary to-[#C39595]"
         >
-          <img src="src/assets/cherry-blossom.svg" className="w-5" alt="logo" />
+          <img src={cherrySvg} className="w-5" alt="logo" />
         </motion.div>
         <p className="font-libertinus-seif tracking-widest text-white/40 text-xs md:text-sm whitespace-nowrap">
           &copy; {new Date().getFullYear()} ShiroNeko_99. Make with{" "}
