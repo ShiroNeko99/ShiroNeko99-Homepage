@@ -5,7 +5,7 @@ import Navbar from "./components/Navbar";
 import { FaArrowDown, FaExternalLinkAlt, FaTools } from "react-icons/fa";
 import { RiStackshareLine } from "react-icons/ri";
 import { TbBrandNextjs, TbBrandVite } from "react-icons/tb";
-import { FaGithub, FaNodeJs, FaReact } from "react-icons/fa6";
+import { FaNodeJs, FaReact } from "react-icons/fa6";
 import { SiFastapi, SiPrisma } from "react-icons/si";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { HiArrowRight } from "react-icons/hi2";
@@ -15,6 +15,9 @@ import { Link } from "react-router-dom";
 import { useTranslation, Trans } from "react-i18next";
 import { useEffect } from "react";
 import abouthImage from './assets/about-image.jpg';
+import kuSparkLogo from './assets/ku-spark-logo.svg';
+
+const SHOW_STUDENT_ROLE = false;
 
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
@@ -72,9 +75,15 @@ function App() {
                 transition={{ delay: 0.4 }}
                 className="font-libertinus-seif flex flex-col sm:flex-row justify-center items-center text-[#ADAAAA] text-lg md:text-2xl gap-2 sm:gap-0 w-full"
               >
-                <p className="sm:flex-1 sm:text-right">{t("hero.role_engineer")}</p>
-                <p className="hidden sm:block px-4 text-[#484847] shrink-0">&</p>
-                <p className="sm:flex-1 sm:text-left">{t("hero.role_student")}</p>
+                <p className={SHOW_STUDENT_ROLE ? "sm:flex-1 sm:text-right" : "text-center"}>
+                  {t("hero.role_engineer")}
+                </p>
+                {SHOW_STUDENT_ROLE && (
+                  <>
+                    <p className="hidden sm:block px-4 text-[#484847] shrink-0">&</p>
+                    <p className="sm:flex-1 sm:text-left">{t("hero.role_student")}</p>
+                  </>
+                )}
               </motion.div>
             </motion.div>
 
@@ -161,7 +170,7 @@ function App() {
                   i18nKey="about.desc_3"
                   components={{
                     year: <span className="text-white font-semibold" />,
-                    vconnect: <span className="text-pink-300 font-semibold" />
+                    kuspark: <span className="text-[#B5BC25] font-semibold" />
                   }}
                   />
               </p>
@@ -287,21 +296,20 @@ function App() {
               whileHover={{ scale: 1.02 }}
               className="bg-[#131313] border border-[#484847]/10 rounded-[32px] md:rounded-[48px] overflow-hidden hover:border-primary/30 transition-all duration-500 group"
             >
-              <div className="aspect-video relative overflow-hidden">
-                <div className="absolute inset-0 bg-linear-to-br from-primary to-[#C39595] opacity-[0.2] group-hover:opacity-[0.4] transition-all duration-500 pointer-events-none" />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <p className="text-2xl md:text-3xl">
-                    {t("works.coming_soon")}
-                  </p>
-                </div>
+              <div className="aspect-video relative overflow-hidden bg-[#F4F6EC] flex items-center justify-center p-8 md:p-10">
+                <img
+                  src={kuSparkLogo}
+                  alt={`${t("works.ku_spark.title")} logo`}
+                  className="w-full max-w-[320px] transition-transform duration-500 group-hover:scale-[1.03]"
+                />
               </div>
               <div className="p-6 md:p-8 space-y-6">
                 <div className="space-y-2">
                   <h4 className="text-xl md:text-2xl font-bold group-hover:text-primary transition-colors">
-                    {t("works.vconnect.title")}
+                    {t("works.ku_spark.title")}
                   </h4>
                   <p className="font-libertinus-seif text-[#ADAAAA] text-sm leading-relaxed">
-                    {t("works.vconnect.description")}
+                    {t("works.ku_spark.description")}
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -315,19 +323,14 @@ function App() {
                   ))}
                 </div>
                 <div className="flex gap-4 pt-4 border-t border-[#484847]/10 font-libertinus-seif">
-                  <p className="text-white/60 bg-[#171717] py-1 px-3 rounded-md border border-[#484847]/50 ">In Development</p>
-                  {/* <a
-                    className="text-white/60 hover:text-white transition-colors flex items-center gap-2 text-sm"
-                    href="#"
-                  >
-                    <FaGithub /> {t("works.links.github")}
-                  </a>
                   <a
-                    className="text-white/60 hover:text-white transition-colors flex items-center gap-2 text-sm"
-                    href="#"
+                    className="inline-flex items-center gap-2 rounded-md bg-[#066261] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#087a78] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B5BC25]"
+                    href="https://ku-spark-web.vercel.app/"
+                    target="_blank"
+                    rel="noreferrer"
                   >
-                    <FaExternalLinkAlt /> {t("works.links.demo")}
-                  </a>*/}
+                    <FaExternalLinkAlt /> {t("works.links.cta")}
+                  </a>
                 </div>
               </div>
             </motion.div>

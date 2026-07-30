@@ -18,7 +18,7 @@
     "title": "Hi I'm <highlightP>ShiroNeko_99</highlightP>",
     "desc_1": "Currently I'm a student in <highlightS><iup>Bachelor of Engineering Program in Software and Knowledge Engineering (international) (SKE)</iup></highlightS> at <highlightS><ku>Kasetsart University</ku></highlightS> ",
     "desc_2": "I have an interest in many fields, both in software and hardware. Specialty in website development, game development, and Artificial Intelligence. Besides that, I'm volunteering for other projects, such as a translator for <fngame>Furnish Master game</fngame> and <crafty>Crafty Controller Program</crafty>. I have been working on the design and development of <fnweb>Furnish Master Website</fnweb>",
-    "desc_3": "In <year>2026</year>, I started developing a new project called <vconnect>'VConnect'</vconnect> that is designed to help Streamers and VTubers create a connection and friendship together. This project is focuses on privacy and security to protect the customer. Currently, this project is still in the development stage and does not have a schedule for release at this time."
+    "desc_3": "In <year>2026</year>, I started developing <kuspark>'KU Spark'</kuspark>, a PWA for Kasetsart University students to find friends or partners within the university."
   },
   "tools": {
     "title": "Stack & Tools",
@@ -37,13 +37,14 @@
     "title": "Featured Works",
     "view_archive": "VIEW ARCHIVE",
     "coming_soon": "Coming Soon!",
-    "vconnect": {
-      "title": "VConnect",
-      "description": "A project that create to help streamer and Vtuber to build a connection and reach thier fans easier."
+    "ku_spark": {
+      "title": "KU Spark",
+      "description": "A PWA design for student at Kasetsart University to finding friends or partners inside the university."
     },
     "links": {
       "github": "GitHub",
-      "demo": "Live Demo"
+      "demo": "Live Demo",
+      "cta": "Open KU Spark"
     }
   },
   "contact": {

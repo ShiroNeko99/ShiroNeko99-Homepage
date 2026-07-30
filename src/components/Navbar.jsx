@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { IoClose, IoMenu } from "react-icons/io5";
 
+const SHOW_LANGUAGE_SWITCHER = false;
+
 const Navbar = () => {
   const [activeSection, setActiveSection] = useState("home");
   const [isOpen, setIsOpen] = useState(false);
@@ -71,12 +73,12 @@ const Navbar = () => {
               </a>
             </li>
           ))}
-          <LanguageSwitcher />
+          {SHOW_LANGUAGE_SWITCHER && <LanguageSwitcher />}
         </ul>
 
         {/* Mobile Toggle & Language (Mobile) */}
         <div className="flex items-center gap-4 md:hidden">
-          <LanguageSwitcher />
+          {SHOW_LANGUAGE_SWITCHER && <LanguageSwitcher />}
           <button
             onClick={handleToggle}
             className="p-2 text-white/80 hover:text-white"
