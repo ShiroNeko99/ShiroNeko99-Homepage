@@ -1,18 +1,24 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import "@fontsource-variable/overpass/wght.css";
+import "@fontsource-variable/overpass-mono/wght.css";
 import "./index.css";
-import App from "./App.jsx";
-import "./i18n";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Archive from "./(pages)/Archive/Page.jsx";
+import AppRoutes from "./AppRoutes.jsx";
 
-createRoot(document.getElementById("root")).render(
+const app = (
   <StrictMode>
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<App />} />
-        <Route path="/archive" element={<Archive />} />
-      </Routes>
+      <AppRoutes />
     </BrowserRouter>
-  </StrictMode>,
+  </StrictMode>
 );
+
+const root = document.getElementById("root");
+
+// Production HTML is prerendered (scripts/prerender.mjs), so hydrate it; the dev server serves an empty root.
+if (root.firstElementChild) {
+  hydrateRoot(root, app);
+} else {
+  createRoot(root).render(app);
+}

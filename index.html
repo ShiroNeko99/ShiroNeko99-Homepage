@@ -2,12 +2,96 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ShiroNeko_99 | Homepage</title>
+    <title>Kanatsanan Kritrattanachot (ShiroNeko_99) | Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Kanatsanan Kritrattanachot (ShiroNeko_99), a software engineering student at Kasetsart University building web apps, games and AI projects."
+    />
+    <meta name="author" content="Kanatsanan Kritrattanachot" />
+    <!--robots-->
+    <link rel="canonical" href="https://shironeko99.com/" />
+    <meta name="theme-color" content="#f6f7f9" />
+    <!-- Day or Night Line before first paint: a saved choice wins, otherwise the device setting.
+         Mirrors src/components/ThemeToggle.jsx. -->
+    <script>
+      (function () {
+        var saved = null;
+        try { saved = localStorage.getItem("shironeko-theme"); } catch (e) {}
+        var dark = saved ? saved === "dark" : window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        if (dark) document.querySelector('meta[name="theme-color"]').setAttribute("content", "#0e1013");
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ShiroNeko_99" />
+    <meta property="og:url" content="https://shironeko99.com/" />
+    <meta property="og:title" content="Kanatsanan Kritrattanachot (ShiroNeko_99) | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software engineering student at Kasetsart University building web apps, games and AI projects."
+    />
+    <meta property="og:image" content="https://shironeko99.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kanatsanan Kritrattanachot on the ShiroNeko Line station board: ShiroNeko_99, Software Engineer" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kanatsanan Kritrattanachot (ShiroNeko_99) | Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Software engineering student at Kasetsart University building web apps, games and AI projects."
+    />
+    <meta name="twitter:image" content="https://shironeko99.com/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://shironeko99.com/#website",
+            "url": "https://shironeko99.com/",
+            "name": "ShiroNeko_99",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://shironeko99.com/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://shironeko99.com/#person",
+            "name": "Kanatsanan Kritrattanachot",
+            "alternateName": "ShiroNeko_99",
+            "url": "https://shironeko99.com/",
+            "image": "https://shironeko99.com/og-image.png",
+            "jobTitle": "Software Engineer",
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Kasetsart University",
+              "url": "https://www.ku.ac.th/"
+            },
+            "knowsAbout": ["Web development", "Game development", "Artificial intelligence"],
+            "sameAs": [
+              "https://github.com/ShiroNeko99",
+              "https://www.instagram.com/lilac.syr/"
+            ]
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Tale Town Crafting Calculator",
+            "url": "https://talecrafting.shironeko99.com/",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Web",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@id": "https://shironeko99.com/#person" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
