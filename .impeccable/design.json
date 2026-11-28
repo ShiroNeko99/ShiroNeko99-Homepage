@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T23:00:00Z",
+  "title": "Design System: ShiroNeko_99",
+  "extensions": {
+    "colorMeta": {
+      "line-sakura": {
+        "role": "primary",
+        "displayName": "ShiroNeko Line Sakura",
+        "canonical": "#cc3d67",
+        "cssVar": "--color-line",
+        "tonalRamp": [
+          "oklch(25% 0.07 5)",
+          "oklch(35% 0.11 5)",
+          "oklch(45% 0.15 5)",
+          "oklch(57% 0.17 5)",
+          "oklch(67% 0.14 5)",
+          "oklch(77% 0.1 5)",
+          "oklch(87% 0.06 5)",
+          "oklch(95% 0.025 5)"
+        ],
+        "theme": "day"
+      },
+      "line-sakura-soft": {
+        "role": "primary",
+        "displayName": "Sakura Wash",
+        "canonical": "#fbe9ee",
+        "cssVar": "--color-line-soft",
+        "tonalRamp": [
+          "oklch(25% 0.07 5)",
+          "oklch(35% 0.11 5)",
+          "oklch(45% 0.15 5)",
+          "oklch(57% 0.17 5)",
+          "oklch(67% 0.14 5)",
+          "oklch(77% 0.1 5)",
+          "oklch(87% 0.06 5)",
+          "oklch(95% 0.025 5)"
+        ],
+        "theme": "day"
+      },
+      "transfer-mint": {
+        "role": "secondary",
+        "displayName": "Furnish Mint",
+        "canonical": "#23856f",
+        "cssVar": "--color-mint",
+        "tonalRamp": [
+          "oklch(22% 0.04 170)",
+          "oklch(32% 0.06 170)",
+          "oklch(43% 0.08 170)",
+          "oklch(54% 0.1 170)",
+          "oklch(65% 0.09 170)",
+          "oklch(76% 0.07 170)",
+          "oklch(86% 0.04 170)",
+          "oklch(95% 0.02 170)"
+        ],
+        "theme": "both"
+      },
+      "transfer-tale": {
+        "role": "secondary",
+        "displayName": "Tale Blue",
+        "canonical": "#1f4fc4",
+        "cssVar": "--color-tale",
+        "tonalRamp": [
+          "oklch(22% 0.09 265)",
+          "oklch(32% 0.14 265)",
+          "oklch(41% 0.18 265)",
+          "oklch(48% 0.19 265)",
+          "oklch(60% 0.15 265)",
+          "oklch(72% 0.1 265)",
+          "oklch(84% 0.05 265)",
+          "oklch(95% 0.02 265)"
+        ],
+        "theme": "day"
+      },
+      "transfer-crafty": {
+        "role": "secondary",
+        "displayName": "Crafty Violet",
+        "canonical": "#6f55c9",
+        "cssVar": "--color-crafty",
+        "tonalRamp": [
+          "oklch(22% 0.08 290)",
+          "oklch(32% 0.12 290)",
+          "oklch(42% 0.16 290)",
+          "oklch(52% 0.17 290)",
+          "oklch(63% 0.14 290)",
+          "oklch(74% 0.1 290)",
+          "oklch(85% 0.05 290)",
+          "oklch(95% 0.02 290)"
+        ],
+        "theme": "both"
+      },
+      "sign-ink": {
+        "role": "neutral",
+        "displayName": "Sign Ink",
+        "canonical": "#16191d",
+        "cssVar": "--color-ink",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(21% 0.01 250)",
+          "oklch(32% 0.012 250)",
+          "oklch(44% 0.015 250)",
+          "oklch(58% 0.012 250)",
+          "oklch(72% 0.01 250)",
+          "oklch(86% 0.006 250)",
+          "oklch(95% 0.003 250)"
+        ],
+        "theme": "day"
+      },
+      "sign-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#4a525c",
+        "cssVar": "--color-ink-2",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(25% 0.012 250)",
+          "oklch(35% 0.015 250)",
+          "oklch(45% 0.018 250)",
+          "oklch(58% 0.014 250)",
+          "oklch(72% 0.01 250)",
+          "oklch(86% 0.006 250)",
+          "oklch(95% 0.003 250)"
+        ],
+        "theme": "day"
+      },
+      "platform-white": {
+        "role": "neutral",
+        "displayName": "Platform White",
+        "canonical": "#f6f7f9",
+        "cssVar": "--color-ground",
+        "tonalRamp": [
+          "oklch(15% 0.005 250)",
+          "oklch(28% 0.006 250)",
+          "oklch(42% 0.006 250)",
+          "oklch(56% 0.006 250)",
+          "oklch(70% 0.005 250)",
+          "oklch(83% 0.004 250)",
+          "oklch(92% 0.003 250)",
+          "oklch(97.5% 0.003 250)"
+        ],
+        "theme": "day"
+      },
+      "enamel-board": {
+        "role": "neutral",
+        "displayName": "Enamel Board",
+        "canonical": "#ffffff",
+        "cssVar": "--color-board",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(83% 0 0)",
+          "oklch(93% 0 0)",
+          "oklch(100% 0 0)"
+        ],
+        "theme": "day"
+      },
+      "board-rule": {
+        "role": "neutral",
+        "displayName": "Board Rule",
+        "canonical": "#dde1e6",
+        "cssVar": "--color-rule",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(28% 0.01 250)",
+          "oklch(42% 0.01 250)",
+          "oklch(56% 0.01 250)",
+          "oklch(70% 0.009 250)",
+          "oklch(82% 0.008 250)",
+          "oklch(91% 0.007 250)",
+          "oklch(97% 0.003 250)"
+        ],
+        "theme": "day"
+      },
+      "on-ink": {
+        "role": "neutral",
+        "displayName": "On Ink",
+        "canonical": "#ffffff",
+        "cssVar": "--color-on-ink",
+        "theme": "day",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(28% 0 0)",
+          "oklch(42% 0 0)",
+          "oklch(56% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(83% 0 0)",
+          "oklch(93% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "night-line-sakura": {
+        "role": "primary",
+        "displayName": "Night Sakura",
+        "canonical": "#ec6a8d",
+        "cssVar": "--color-line",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(25% 0.07 5)",
+          "oklch(35% 0.11 5)",
+          "oklch(45% 0.15 5)",
+          "oklch(57% 0.17 5)",
+          "oklch(67% 0.14 5)",
+          "oklch(77% 0.1 5)",
+          "oklch(87% 0.06 5)",
+          "oklch(95% 0.025 5)"
+        ]
+      },
+      "night-line-sakura-soft": {
+        "role": "primary",
+        "displayName": "Night Sakura Wash",
+        "canonical": "#3a1f2a",
+        "cssVar": "--color-line-soft",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(25% 0.07 5)",
+          "oklch(35% 0.11 5)",
+          "oklch(45% 0.15 5)",
+          "oklch(57% 0.17 5)",
+          "oklch(67% 0.14 5)",
+          "oklch(77% 0.1 5)",
+          "oklch(87% 0.06 5)",
+          "oklch(95% 0.025 5)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#eef1f4",
+        "cssVar": "--color-ink",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(21% 0.01 250)",
+          "oklch(32% 0.012 250)",
+          "oklch(44% 0.015 250)",
+          "oklch(58% 0.012 250)",
+          "oklch(72% 0.01 250)",
+          "oklch(86% 0.006 250)",
+          "oklch(95% 0.003 250)"
+        ]
+      },
+      "night-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Night Secondary Ink",
+        "canonical": "#a3acb7",
+        "cssVar": "--color-ink-2",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(25% 0.012 250)",
+          "oklch(35% 0.015 250)",
+          "oklch(45% 0.018 250)",
+          "oklch(58% 0.014 250)",
+          "oklch(72% 0.01 250)",
+          "oklch(86% 0.006 250)",
+          "oklch(95% 0.003 250)"
+        ]
+      },
+      "night-on-ink": {
+        "role": "neutral",
+        "displayName": "Night On Ink",
+        "canonical": "#16191d",
+        "cssVar": "--color-on-ink",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(21% 0.01 250)",
+          "oklch(32% 0.012 250)",
+          "oklch(44% 0.015 250)",
+          "oklch(58% 0.012 250)",
+          "oklch(72% 0.01 250)",
+          "oklch(86% 0.006 250)",
+          "oklch(95% 0.003 250)"
+        ]
+      },
+      "night-platform": {
+        "role": "neutral",
+        "displayName": "Night Platform",
+        "canonical": "#0e1013",
+        "cssVar": "--color-ground",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 250)",
+          "oklch(28% 0.006 250)",
+          "oklch(42% 0.006 250)",
+          "oklch(56% 0.006 250)",
+          "oklch(70% 0.005 250)",
+          "oklch(83% 0.004 250)",
+          "oklch(92% 0.003 250)",
+          "oklch(97.5% 0.003 250)"
+        ]
+      },
+      "night-board": {
+        "role": "neutral",
+        "displayName": "Backlit Board",
+        "canonical": "#171a1f",
+        "cssVar": "--color-board",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(21% 0.01 250)",
+          "oklch(32% 0.012 250)",
+          "oklch(44% 0.015 250)",
+          "oklch(58% 0.012 250)",
+          "oklch(72% 0.01 250)",
+          "oklch(86% 0.006 250)",
+          "oklch(95% 0.003 250)"
+        ]
+      },
+      "night-rule": {
+        "role": "neutral",
+        "displayName": "Night Rule",
+        "canonical": "#2b3038",
+        "cssVar": "--color-rule",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.008 250)",
+          "oklch(28% 0.01 250)",
+          "oklch(42% 0.01 250)",
+          "oklch(56% 0.01 250)",
+          "oklch(70% 0.009 250)",
+          "oklch(82% 0.008 250)",
+          "oklch(91% 0.007 250)",
+          "oklch(97% 0.003 250)"
+        ]
+      },
+      "night-transfer-tale": {
+        "role": "secondary",
+        "displayName": "Tale Blue Relit",
+        "canonical": "#3d6ee6",
+        "cssVar": "--color-tale",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(22% 0.09 265)",
+          "oklch(32% 0.14 265)",
+          "oklch(41% 0.18 265)",
+          "oklch(48% 0.19 265)",
+          "oklch(60% 0.15 265)",
+          "oklch(72% 0.1 265)",
+          "oklch(84% 0.05 265)",
+          "oklch(95% 0.02 265)"
+        ]
+      },
+      "lit-sign-board": {
+        "role": "neutral",
+        "displayName": "Lit Sign Board",
+        "canonical": "#e9ecf0",
+        "cssVar": "--color-board (inside .sign-lit, night)",
+        "theme": "night",
+        "tonalRamp": [
+          "oklch(15% 0.005 250)",
+          "oklch(28% 0.006 250)",
+          "oklch(42% 0.006 250)",
+          "oklch(56% 0.006 250)",
+          "oklch(70% 0.005 250)",
+          "oklch(83% 0.004 250)",
+          "oklch(92% 0.003 250)",
+          "oklch(97.5% 0.003 250)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Station Name",
+        "purpose": "The display name on the home station board only."
+      },
+      "headline": {
+        "displayName": "Stop Name",
+        "purpose": "Uppercase section names, white on a dark ink station plate beside their station dot."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names, dark-button labels, nav wordmark."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Document base (18px); paragraphs in Secondary Ink, max 65ch."
+      },
+      "label": {
+        "displayName": "Signage Label",
+        "purpose": "Uppercase tracked labels: line stripe, row headers, Next and Or find me cues, word-only status bands."
+      },
+      "data": {
+        "displayName": "Timetable Data",
+        "purpose": "Overpass Mono for dates, live state and codes only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sign-glow",
+        "value": "border-color: transparent; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 0 36px -4px rgb(236 240 255 / 0.22), 0 18px 80px -24px rgb(236 106 141 / 0.35)",
+        "purpose": "Night only, hero station board only (.sign-glow): emitted light of a backlit sign, not elevation. Never on content boards, buttons or chips."
+      }
+    ],
+    "states": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid var(--color-ink); outline-offset: 3px; border-radius: 2px",
+        "purpose": "Site-wide :focus-visible; follows the theme."
+      },
+      {
+        "name": "current-stop-halo",
+        "value": "box-shadow: 0 0 0 4px color-mix(in oklab, var(--color-line) 20%, transparent)",
+        "purpose": "Ring around the current stop on the desktop line map (ring-4 ring-line/20); a state halo, not elevation."
+      },
+      {
+        "name": "stop-lit-halo",
+        "value": "background-color: var(--color-line); box-shadow: 0 0 0 5px color-mix(in oklab, var(--color-line) 22%, transparent)",
+        "purpose": "Station dot once the page rail's fill has reached it (.stop-dot[data-reached]); 300ms fade when motion is allowed."
+      },
+      {
+        "name": "header-glass",
+        "value": "background: color-mix(in oklab, var(--color-ground) 92%, transparent); backdrop-filter: blur(8px)",
+        "purpose": "Sticky header over scrolled content, both themes."
+      },
+      {
+        "name": "selection",
+        "value": "background: var(--color-line); color: var(--color-on-ink)",
+        "purpose": "Text selection."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing (--ease-out-expo) for every travel, fill, reveal and nudge."
+      },
+      {
+        "name": "reduced-motion-gate",
+        "value": "@media (prefers-reduced-motion: no-preference)",
+        "purpose": "All animation lives inside this query; content is visible by default with no hidden entrance state."
+      },
+      {
+        "name": "stripe-wipe",
+        "value": "clip-path inset(0 100% 0 0) -> inset(0), 900ms cubic-bezier(0.16, 1, 0.3, 1), 150ms delay",
+        "purpose": "Load arrival, part one: the hero line stripe sweeps in like an arriving train (.anim-stripe)."
+      },
+      {
+        "name": "line-draw",
+        "value": "scaleX(0) -> 1 from left, 900ms cubic-bezier(0.16, 1, 0.3, 1), delay 700ms + 160ms per line",
+        "purpose": "Load arrival, part two: once the stripe lands, transfer bars draw out from their start in order (.anim-draw). The only other load motion."
+      },
+      {
+        "name": "focus-parity",
+        "value": ".group:is(:hover, :focus-visible); group-focus-visible",
+        "purpose": "Every hover response (charm, bloom, nudges, back arrow, transfer bar) also fires on keyboard focus."
+      },
+      {
+        "name": "charm-swing",
+        "value": "rotate 0/16/-10/5/0deg, 1.6s ease-out",
+        "purpose": "Sakura charm swings from its stem on hover or focus (.charm, origin 32px 63.5px in the viewBox). No load-time swing."
+      },
+      {
+        "name": "bloom-turn",
+        "value": "rotate(72deg), 700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Small mark's blossom turns one petal on hover or focus (.bloom)."
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "translateX(4px) or translate(3px, -3px), 300ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Arrows lean toward their destination on hover or focus (.nudge, .nudge-up); back arrows move -4px."
+      },
+      {
+        "name": "rail-fill",
+        "value": "scaleY(0..1) from top, set from scroll position (no transition)",
+        "purpose": "One continuous rail from the first to the last .stop-dot (LineRail); its single sakura fill reaches the middle of the viewport."
+      },
+      {
+        "name": "stop-light",
+        "value": "background-color, box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "A .stop-dot lights when the rail fill reaches it (data-reached). Transition only when motion is allowed."
+      },
+      {
+        "name": "line-fill",
+        "value": "transform 700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Nav line-map sakura fill scaling to the current stop (desktop and mobile). Removed under reduced motion."
+      },
+      {
+        "name": "menu-reveal",
+        "value": "grid-template-rows 500ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Mobile vertical line map open and close. Removed under reduced motion."
+      },
+      {
+        "name": "switch-fill",
+        "value": "scaleX(0) -> 1 from left, 500ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Day/Night line: sakura fill rides from the Day stop to the Night stop. Removed under reduced motion."
+      },
+      {
+        "name": "theme-reveal",
+        "value": "::view-transition-old(root) static; ::view-transition-new(root) stripe-in clip-path wipe left -> right, 750ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Theme switch: the new lights come on along the line. Skipped under reduced motion."
+      },
+      {
+        "name": "transfer-bar-grow",
+        "value": "scaleY(0.667) -> 1 from bottom, 300ms cubic-bezier(0.16, 1, 0.3, 1), inside a fixed 12px slot",
+        "purpose": "Transfer bar grows 8 -> 12px on hover or focus; transform only, no reflow."
+      },
+      {
+        "name": "color-state",
+        "value": "color, background-color, border-color 200ms",
+        "purpose": "Button and link hover colour shifts; station dots 300ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ],
+    "themes": [
+      {
+        "name": "day",
+        "selector": ":root (Tailwind @theme)",
+        "colorScheme": "light",
+        "themeColor": "#f6f7f9",
+        "tokens": {
+          "--color-ground": "platform-white",
+          "--color-board": "enamel-board",
+          "--color-ink": "sign-ink",
+          "--color-ink-2": "sign-ink-secondary",
+          "--color-on-ink": "on-ink",
+          "--color-rule": "board-rule",
+          "--color-line": "line-sakura",
+          "--color-line-soft": "line-sakura-soft",
+          "--color-tale": "transfer-tale"
+        }
+      },
+      {
+        "name": "night-line",
+        "selector": "[data-theme=\"dark\"] on <html>; Tailwind variant @custom-variant dark",
+        "colorScheme": "dark",
+        "themeColor": "#0e1013",
+        "tokens": {
+          "--color-ground": "night-platform",
+          "--color-board": "night-board",
+          "--color-ink": "night-ink",
+          "--color-ink-2": "night-ink-secondary",
+          "--color-on-ink": "night-on-ink",
+          "--color-rule": "night-rule",
+          "--color-line": "night-line-sakura",
+          "--color-line-soft": "night-line-sakura-soft",
+          "--color-tale": "night-transfer-tale"
+        },
+        "note": "Mint and Crafty transfer colours unchanged; Tale is relit to #3d6ee6 (4.1:1 on night ground, white text 4.6:1). Boot script in index.html sets data-theme before paint from localStorage 'shironeko-theme', else prefers-color-scheme, and updates theme-color."
+      },
+      {
+        "name": "lit-sign",
+        "selector": "[data-theme=\"dark\"] .sign-lit",
+        "colorScheme": "light",
+        "appliesTo": "Hero station board, station-code rings (LineCode), Logo badge",
+        "tokens": {
+          "--color-board": "lit-sign-board",
+          "--color-ink": "sign-ink",
+          "--color-ink-2": "sign-ink-secondary",
+          "--color-on-ink": "on-ink",
+          "--color-rule": "board-rule",
+          "--color-line": "line-sakura",
+          "--color-line-soft": "line-sakura-soft"
+        },
+        "note": "At night signs keep their daytime face; everything else is the dark platform."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink signage button with trailing arrow; hovers to sakura and nudges its arrow. A light plate with dark text in Night Line.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Works: Tale Town Crafting Calculator <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M13.5 4.5 21 12l-7.5 7.5M21 12H3\"/></svg></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--color-ink, #16191d); color: var(--color-on-ink, #fff); padding: 12px 20px; border-radius: 4px; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; font-size: 18px; line-height: 28px; font-weight: 800; text-decoration: none; transition: background-color 200ms; } .ds-btn-primary:hover { background: var(--color-line, #cc3d67); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-ink, #16191d); outline-offset: 3px; } .ds-btn-primary svg { transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1); } @media (prefers-reduced-motion: no-preference) { .ds-btn-primary:is(:hover, :focus-visible) svg { transform: translateX(4px); } }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Light board button with a soft ink border that firms on hover. Copy-email.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/></svg>shironeko_9908@proton.me</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: var(--color-board, #fff); color: var(--color-ink, #16191d); border: 1px solid color-mix(in oklab, var(--color-ink, #16191d) 25%, transparent); padding: 12px 20px; border-radius: 4px; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; font-size: 18px; line-height: 28px; font-weight: 700; cursor: pointer; transition: border-color 200ms; } .ds-btn-secondary:hover { border-color: var(--color-ink, #16191d); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--color-ink, #16191d); outline-offset: 3px; }"
+    },
+    {
+      "name": "Transfer Button",
+      "kind": "button",
+      "refersTo": "button-transfer",
+      "description": "Featured project CTA filled with its transfer colour and a white label; brightens 110% on hover, arrow nudges up-right.",
+      "html": "<a class=\"ds-btn-transfer\" href=\"#\" style=\"--c: var(--color-tale, #1f4fc4)\">Open Calculator <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M4.5 19.5l15-15M8.25 4.5H19.5v11.25\"/></svg></a>",
+      "css": ".ds-btn-transfer { display: inline-flex; align-items: center; gap: 8px; background: var(--c); color: #fff; padding: 12px 20px; border-radius: 4px; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; font-size: 18px; line-height: 28px; font-weight: 800; text-decoration: none; transition: filter 200ms; } .ds-btn-transfer:hover { filter: brightness(1.1); } .ds-btn-transfer:focus-visible { outline: 2px solid var(--color-ink, #16191d); outline-offset: 3px; } .ds-btn-transfer svg { transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1); } @media (prefers-reduced-motion: no-preference) { .ds-btn-transfer:is(:hover, :focus-visible) svg { transform: translate(3px, -3px); } }"
+    },
+    {
+      "name": "Day/Night Switch",
+      "kind": "custom",
+      "refersTo": "theme-toggle",
+      "description": "role=switch drawn as a two-stop line DAY ●━━○ NIGHT with labels always shown: 18px stop dots 48px apart on a rule track, sakura fill rides to the current stop, halo on the current stop; checked means Night Line. In the header from 768px, at the foot of the mobile menu below that.",
+      "html": "<button type=\"button\" role=\"switch\" aria-checked=\"false\" aria-label=\"Night mode\" class=\"ds-dn\"><span class=\"ds-dn-label ds-dn-day\" aria-hidden=\"true\">Day</span><span class=\"ds-dn-line\" aria-hidden=\"true\"><span class=\"ds-dn-track\"></span><span class=\"ds-dn-fill\"></span><span class=\"ds-dn-stop ds-dn-a\"></span><span class=\"ds-dn-stop ds-dn-b\"></span></span><span class=\"ds-dn-label ds-dn-night\" aria-hidden=\"true\">Night</span></button>",
+      "css": ".ds-dn { display: inline-flex; align-items: center; gap: 10px; padding: 4px 0; border: 0; background: none; cursor: pointer; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; font-size: 14px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; } .ds-dn-day { color: var(--color-ink, #16191d); } .ds-dn-night { color: var(--color-ink-2, #4a525c); } .ds-dn-line { position: relative; display: block; width: 66px; height: 18px; } .ds-dn-track, .ds-dn-fill { position: absolute; left: 7px; right: 7px; top: 7px; height: 4px; border-radius: 9999px; background: var(--color-rule, #dde1e6); } .ds-dn-fill { background: var(--color-line, #cc3d67); transform-origin: left; transform: scaleX(0); transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-dn-stop { position: absolute; top: 0; width: 18px; height: 18px; box-sizing: border-box; border-radius: 9999px; border: 3px solid var(--color-line, #cc3d67); transition: background-color 200ms 200ms, box-shadow 200ms; } .ds-dn-a { left: 0; background: var(--color-line, #cc3d67); box-shadow: 0 0 0 4px color-mix(in oklab, var(--color-line, #cc3d67) 20%, transparent); } .ds-dn-b { right: 0; background: var(--color-ground, #f6f7f9); } .ds-dn:hover .ds-dn-b { background: var(--color-line-soft, #fbe9ee); } .ds-dn[aria-checked=\"true\"] .ds-dn-fill { transform: scaleX(1); } .ds-dn[aria-checked=\"true\"] .ds-dn-a { box-shadow: none; } .ds-dn[aria-checked=\"true\"] .ds-dn-b { background: var(--color-line, #cc3d67); box-shadow: 0 0 0 4px color-mix(in oklab, var(--color-line, #cc3d67) 20%, transparent); } .ds-dn[aria-checked=\"true\"] .ds-dn-day { color: var(--color-ink-2, #4a525c); } .ds-dn[aria-checked=\"true\"] .ds-dn-night { color: var(--color-ink, #16191d); } .ds-dn:focus-visible { outline: 2px solid var(--color-ink, #16191d); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-dn-fill { transition: none; } .ds-dn-stop { transition-delay: 0s; } }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Round static tag for languages, tools, stack and project tags.",
+      "html": "<ul class=\"ds-chips\"><li class=\"ds-chip\">TypeScript</li><li class=\"ds-chip\">Python</li><li class=\"ds-chip\">Docker</li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; } .ds-chip { display: inline-flex; align-items: center; gap: 8px; background: var(--color-ground, #f6f7f9); color: var(--color-ink, #16191d); border: 1px solid var(--color-rule, #dde1e6); border-radius: 9999px; padding: 4px 12px; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; font-size: 14px; line-height: 20px; font-weight: 600; }"
+    },
+    {
+      "name": "Station Board",
+      "kind": "card",
+      "refersTo": "board",
+      "description": "The home hero as a platform name sign: badge and name, sakura line stripe, previous and next stop row. At night it stays a lit sign (.sign-lit) and glows (.sign-glow).",
+      "html": "<div class=\"ds-board\"><div class=\"ds-board-head\"><h1 class=\"ds-board-name\">Kanatsanan Kritrattanachot</h1><p class=\"ds-board-meta\">ShiroNeko_99 <span class=\"ds-dot\"></span> Software engineer</p></div><div class=\"ds-stripe\"><span>ShiroNeko Line</span><span>SN 99</span></div><div class=\"ds-board-foot\"><a class=\"ds-prev\" href=\"#\">&larr; Kasetsart University, SKE</a><span class=\"ds-next\">Next</span></div></div>",
+      "css": ".ds-board { overflow: hidden; background: var(--color-board, #fff); border: 1px solid var(--color-rule, #dde1e6); border-radius: 6px; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; color: var(--color-ink, #16191d); } .ds-board-head { padding: 24px; } .ds-board-name { margin: 0; font-size: 44px; line-height: 0.98; font-weight: 900; letter-spacing: -0.03em; } .ds-board-meta { margin: 16px 0 0; display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; color: var(--color-ink-2, #4a525c); } .ds-dot { width: 6px; height: 6px; border-radius: 9999px; background: var(--color-line, #cc3d67); } .ds-stripe { display: flex; justify-content: space-between; align-items: center; height: 32px; padding: 0 24px; background: var(--color-line, #cc3d67); color: var(--color-on-ink, #fff); font-size: 14px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; } .ds-board-foot { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; } .ds-prev { font-weight: 700; color: var(--color-ink-2, #4a525c); text-decoration: none; transition: color 200ms; } .ds-prev:hover { color: var(--color-ink, #16191d); } .ds-next { font-size: 14px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-ink-2, #4a525c); } @media (prefers-reduced-motion: no-preference) { .ds-stripe { animation: ds-stripe-in 900ms cubic-bezier(0.16, 1, 0.3, 1) 150ms both; } } @keyframes ds-stripe-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } } [data-theme=\"dark\"] .ds-board { --color-board: #e9ecf0; --color-ink: #16191d; --color-ink-2: #4a525c; --color-on-ink: #fff; --color-rule: #dde1e6; --color-line: #cc3d67; border-color: transparent; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 0 36px -4px rgb(236 240 255 / 0.22), 0 18px 80px -24px rgb(236 106 141 / 0.35); }"
+    },
+    {
+      "name": "Transfer Line",
+      "kind": "custom",
+      "refersTo": "station-code",
+      "description": "A project as a transfer line: a bar in its own colour (draws in on load; grows 8 -> 12px by scaleY inside a fixed slot on hover or focus), station-code ring, title, status band with mono data and sans words.",
+      "html": "<a class=\"ds-transfer\" href=\"#\" style=\"--tc: var(--color-tale, #1f4fc4)\"><span class=\"ds-slot\"><span class=\"ds-bar\"></span></span><span class=\"ds-transfer-title\"><span class=\"ds-code\">TC</span><span class=\"ds-transfer-name\">Tale Town Crafting Calculator</span></span><span class=\"ds-status\"><span class=\"ds-mono\">2026</span><span class=\"ds-sep\"></span><span class=\"ds-word\">Calculator</span><span class=\"ds-sep\"></span><span class=\"ds-mono\">Live</span></span></a>",
+      "css": ".ds-transfer { display: block; max-width: 340px; color: var(--color-ink, #16191d); text-decoration: none; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; } .ds-slot { display: block; height: 12px; margin-bottom: 16px; transform-origin: left; } .ds-bar { display: block; height: 100%; background: var(--tc); transform-origin: bottom; transform: scaleY(0.667); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-transfer:hover .ds-bar, .ds-transfer:focus-visible .ds-bar { transform: scaleY(1); } .ds-transfer-title { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 800; } .ds-transfer:is(:hover, :focus-visible) .ds-transfer-name { text-decoration: underline; text-decoration-thickness: 2px; } .ds-code { display: inline-grid; place-items: center; width: 36px; height: 36px; box-sizing: border-box; flex-shrink: 0; background: var(--color-board, #fff); border: 3px solid var(--tc); border-radius: 9999px; font-size: 14px; font-weight: 900; } .ds-status { display: block; margin-top: 8px; font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-ink-2, #4a525c); } .ds-mono { font-family: 'Overpass Mono Variable', 'Overpass Mono', ui-monospace, monospace; font-weight: 600; } .ds-word { font-weight: 800; } .ds-sep { display: inline-block; width: 4px; height: 4px; margin: 0 8px; border-radius: 9999px; background: currentColor; vertical-align: middle; } .ds-transfer:focus-visible { outline: 2px solid var(--color-ink, #16191d); outline-offset: 3px; } @media (prefers-reduced-motion: no-preference) { .ds-slot { animation: ds-draw 900ms cubic-bezier(0.16, 1, 0.3, 1) 700ms both; } } @keyframes ds-draw { from { transform: scaleX(0); } }"
+    },
+    {
+      "name": "Line Map Navigation",
+      "kind": "nav",
+      "description": "Desktop header line map: five stops on a rule track, sakura fill riding to the current stop.",
+      "html": "<nav class=\"ds-linemap\" aria-label=\"Sections\"><ol><span class=\"ds-track\"></span><span class=\"ds-fill\" style=\"transform: scaleX(0.5)\"></span><li><a href=\"#\"><span class=\"ds-stop is-passed\"></span>Home</a></li><li><a href=\"#\"><span class=\"ds-stop is-passed\"></span>About</a></li><li><a href=\"#\" aria-current=\"location\"><span class=\"ds-stop is-passed is-current\"></span>Tools</a></li><li><a href=\"#\"><span class=\"ds-stop\"></span>Works</a></li><li><a href=\"#\"><span class=\"ds-stop\"></span>Contact</a></li></ol></nav>",
+      "css": ".ds-linemap ol { position: relative; display: flex; width: 440px; margin: 0; padding: 0; list-style: none; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; } .ds-linemap li { width: 88px; } .ds-track, .ds-fill { position: absolute; top: 7px; left: 44px; right: 44px; height: 4px; border-radius: 9999px; background: var(--color-rule, #dde1e6); } .ds-fill { background: var(--color-line, #cc3d67); transform-origin: left; transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-linemap a { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--color-ink-2, #4a525c); text-decoration: none; } .ds-linemap a:hover, .ds-linemap a[aria-current] { color: var(--color-ink, #16191d); } .ds-stop { position: relative; z-index: 1; width: 18px; height: 18px; box-sizing: border-box; border-radius: 9999px; border: 3px solid var(--color-line, #cc3d67); background: var(--color-ground, #f6f7f9); transition: background-color 300ms; } .ds-linemap a:hover .ds-stop { background: var(--color-line-soft, #fbe9ee); } .ds-stop.is-passed, .ds-linemap a:hover .ds-stop.is-passed { background: var(--color-line, #cc3d67); } .ds-stop.is-current { box-shadow: 0 0 0 4px color-mix(in oklab, var(--color-line, #cc3d67) 20%, transparent); } .ds-linemap a:focus-visible { outline: 2px solid var(--color-ink, #16191d); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-fill { transition: none; } }"
+    },
+    {
+      "name": "Stop Heading",
+      "kind": "custom",
+      "description": "Section heading as a stop: ring-shaped station dot on the page rail beside an ink station plate; the dot lights when the rail's fill reaches it.",
+      "html": "<div class=\"ds-stophead\"><span class=\"ds-ring\" data-reached></span><h2>Works</h2></div>",
+      "css": ".ds-stophead { display: flex; align-items: center; gap: 12px; font-family: 'Overpass Variable', Overpass, system-ui, sans-serif; } .ds-ring { width: 22px; height: 22px; box-sizing: border-box; border-radius: 9999px; border: 4px solid var(--color-line, #cc3d67); background: var(--color-board, #fff); } .ds-stophead h2 { margin: 0; padding: 2px 14px; border-radius: 4px; background: var(--color-ink, #16191d); color: var(--color-on-ink, #fff); font-size: 18px; line-height: 28px; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; } .ds-ring { transition: background-color 300ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-ring[data-reached] { background: var(--color-line, #cc3d67); box-shadow: 0 0 0 5px color-mix(in oklab, var(--color-line, #cc3d67) 22%, transparent); }",
+      "refersTo": "stop-plate"
+    }
+  ],
+  "narrative": {
+    "northStar": "The ShiroNeko Line",
+    "overview": "The whole site is one train line read as station signage. Each page section is a stop on the line, each project is a transfer line with its own colour, and the visitor reads the page the way a rider reads a platform: a big station-name board first, then the rail, then the next stop. By day the ground is cool platform white, content sits on white enamel boards with hairline edges, and the only loud surface is the solid sakura line stripe. By night (\"Night Line\") the platform goes dark: near-black ground, charcoal content panels, light ink and a brighter sakura. The signs themselves stay lit: the station-name board, the station-code rings and the badge keep their daytime face and give off a soft light, the way backlit station signage reads after dark. The layout, shapes and type never change between the two; only the colour tokens swap.\n\nDensity is calm and legible, not editorial: wide 72rem column, generous stop spacing, one type family doing everything, hierarchy carried by weight and case rather than by a ladder of sizes. Personality comes from the line itself (the badge logo with cat ears, the rail and station dots, the map that fills as you scroll), never from decoration layered on top. Motion has one grammar: things travel along the line. Stripes wipe in like an arriving train, transfer bars draw out from their start, one continuous rail fills as you scroll, the lights come on along the line when night falls, and the badge's sakura charm swings on its stem.\n\nThe world replaced an earlier dark pink-and-mint look; it rejects dark bento grids with a neon accent and a centred hero floating over cards. Night Line is the same signage world at night, not a return to that look.",
+    "keyCharacteristics": [
+      "Flat enamel boards with 1px rule edges and a 6px corner; no drop shadows in either theme, and at night only the lit station sign glows.",
+      "One line colour (sakura) for the rail, stripe, station dots and hover; transfer colours belong only to their project.",
+      "Two themes from one token set: Day (light) and Night Line (dark), switched on `<html data-theme>`; at night the signs stay lit while the platform goes dark.",
+      "Overpass for every word, Overpass Mono only for dates, live state and codes.",
+      "Two text sizes outside the station name (18px and 14px), ranked by weight and case.",
+      "Round station-number badges (coloured ring, ink code) mark projects and the brand; section names sit on ink station plates.",
+      "Motion travels along the line, uses one expo-out easing, and plays only when the visitor allows motion; content is always visible without it."
+    ],
+    "rules": [
+      {
+        "name": "The One Line Rule",
+        "body": "Sakura is the line, not a highlight colour. It marks the rail, stops, stripe and interaction states; it never fills a content board or tints body text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Transfer Ownership Rule",
+        "body": "A transfer colour appears only on the project it belongs to. A new project gets a new transfer colour token; it never borrows sakura or another project's colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lit Sign Rule",
+        "body": "At night only signs stay lit: the station-name board, station-code rings and the badge carry `.sign-lit`. Content boards, chips, buttons and the footer are never lit; they are the dark platform.",
+        "section": "colors"
+      },
+      {
+        "name": "The Role Not Theme Rule",
+        "body": "Components use role tokens (`ink`, `ink-2`, `on-ink`, `ground`, `board`, `rule`, `line`) and never hardcode a Day or Night value. Text on an ink plate, ink button or sakura is `on-ink`, never literal white; only text on a transfer band is literal white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Sizes Rule",
+        "body": "Outside the station name, text is 18px or 14px. Rank comes from weight (400 / 600 / 700 / 800 / 900) and from uppercase tracking, never from a third size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Timetable Rule",
+        "body": "Mono is for data: dates, live state, codes. Words, roles and labels stay in Overpass, even inside the same status line.",
+        "section": "typography"
+      },
+      {
+        "name": "The Enamel Rule",
+        "body": "Surfaces are flat enamel: board, 1px rule, 6px corner. If something needs to stand out, give it the line stripe or a transfer band, not a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Emitted Light Rule",
+        "body": "Night depth for a sign comes from the light it gives off (`.sign-glow`), never from a drop shadow. Content boards stay dark panels without glow; only the station-name board glows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put every content block on an Enamel Board: board fill, 1px Board Rule edge, 6px corner, no shadow.",
+      "Do keep text to 18px and 14px outside the station name, and rank by weight and uppercase tracking.",
+      "Do use Overpass Mono only for dates, live state and codes, and split mixed status lines so words stay in Overpass.",
+      "Do give each new project its own transfer colour token, a station code, and a status band.",
+      "Do use the text-free sakura-face mark whenever the logo renders at 40px or smaller.",
+      "Do carry the line-map fill on both desktop and mobile headers, and drop its transition under reduced motion.",
+      "Do style through role tokens so every surface works in Day and Night Line, and use `on-ink` for text on ink plates, ink buttons and sakura.",
+      "Do make new motion travel along the line with expo-out easing, keep it inside `prefers-reduced-motion: no-preference`, and leave content visible when it does not run; every hover response also fires on keyboard focus."
+    ],
+    "donts": [
+      "Don't add drop shadows to anything, or glows to content boards, buttons or chips; the only glow is a lit sign's at night.",
+      "Don't use sakura as a fill for content boards or as body text colour; it is the line.",
+      "Don't reuse a project's transfer colour for anything outside that project.",
+      "Don't return to the old pink-and-mint look, a bento grid or a neon accent, or float a centred hero over cards; Night Line keeps the signage layout and only swaps tokens.",
+      "Don't introduce a second typeface or a third body text size.",
+      "Don't hardcode white or a hex value for themed text; literal white belongs only on transfer bands.",
+      "Don't hide content behind an entrance animation; motion decorates content that is already there."
+    ]
+  }
+}

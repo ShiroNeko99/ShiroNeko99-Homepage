@@ -1,4 +1,14 @@
 {
+  "a11y": {
+    "skip_to_content": "Skip to content",
+    "toggle_menu": "Toggle menu",
+    "home": "ShiroNeko_99, back to top",
+    "line_map": "Sections",
+    "external": "(opens in a new tab)",
+    "night_mode": "Night mode",
+    "day": "Day",
+    "night": "Night"
+  },
   "nav": {
     "home": "Home",
     "about": "About",
@@ -7,50 +17,66 @@
     "contact": "Contact"
   },
   "hero": {
-    "aka": "AKA: ShiroNeko_99",
-    "name_first": "Kanatsanan",
-    "name_last": "Kritrattanachot",
-    "role_student": "University Student",
-    "role_engineer": "Software Engineer"
+    "name": "Kanatsanan Kritrattanachot",
+    "handle": "ShiroNeko_99",
+    "kana": "しろねこ",
+    "role": "Software Engineer",
+    "focus": "Web, games & AI",
+    "line": "ShiroNeko Line",
+    "previous": "Kasetsart University, SKE",
+    "next": "Next",
+    "next_cta": "Works: Tale Town Crafting Calculator"
   },
   "about": {
-    "badge": "ABOUT ME",
-    "title": "Hi I'm <highlightP>ShiroNeko_99</highlightP>",
-    "desc_1": "Currently I'm a student in <highlightS><iup>Bachelor of Engineering Program in Software and Knowledge Engineering (international) (SKE)</iup></highlightS> at <highlightS><ku>Kasetsart University</ku></highlightS> ",
-    "desc_2": "I have an interest in many fields, both in software and hardware. Specialty in website development, game development, and Artificial Intelligence. Besides that, I'm volunteering for other projects, such as a translator for <fngame>Furnish Master game</fngame> and <crafty>Crafty Controller Program</crafty>. I have been working on the design and development of <fnweb>Furnish Master Website</fnweb>",
-    "desc_3": "In <year>2026</year>, I started developing <kuspark>'KU Spark'</kuspark>, a PWA for Kasetsart University students to find friends or partners within the university."
+    "desc_1": "Currently I'm a student in the <iup>Bachelor of Engineering Program in Software and Knowledge Engineering (international) (SKE)</iup> at <ku>Kasetsart University</ku>.",
+    "desc_2": "I have an interest in many fields, both in software and hardware, with a specialty in website development, game development, and Artificial Intelligence. Besides that, I volunteer for other projects: I translate for the <fngame>Furnish Master game</fngame> and the <crafty>Crafty Controller program</crafty>, and I have been working on the design and development of the <fnweb>Furnish Master website</fnweb>.",
+    "desc_3": "In <year>2026</year>, I built the <talecraft>Tale Town Crafting Calculator</talecraft>, a free fan-made web app that helps Tale Town players work out crafting costs, track their crafts and manage their inventory."
   },
   "tools": {
     "title": "Stack & Tools",
     "categories": {
-      "programming": "Programming Language",
+      "programming": "Languages",
       "tools": "Tools",
-      "tech_stacks": "Tech Stacks"
-    },
-    "items": {
-      "typescript": "TypeScript",
-      "javascript": "JavaScript",
-      "python": "Python"
+      "tech_stacks": "Stack"
     }
   },
   "works": {
-    "title": "Featured Works",
-    "view_archive": "VIEW ARCHIVE",
-    "coming_soon": "Coming Soon!",
-    "ku_spark": {
-      "title": "KU Spark",
-      "description": "A PWA design for student at Kasetsart University to finding friends or partners inside the university."
+    "title": "Works",
+    "visit": "Visit",
+    "tale_crafting": {
+      "title": "Tale Town Crafting Calculator",
+      "status": "2026 · Live",
+      "description": "A fan-made calculator for Tale Town players: material costs from your market prices, success rates, guarantees, craft history and inventory. Everything stays in your browser.",
+      "image_alt": "Tale Town Crafting Calculator cover",
+      "cta": "Open Calculator"
     },
-    "links": {
-      "github": "GitHub",
-      "demo": "Live Demo",
-      "cta": "Open KU Spark"
+    "furnish_master": {
+      "title": "Furnish Master",
+      "status": "2022 · Translation · Website",
+      "description": "Translator for the game, and design and development of its website."
+    },
+    "crafty": {
+      "title": "Crafty Controller",
+      "status": "2024 · Translation",
+      "description": "Translator for the Minecraft server control panel."
     }
   },
   "contact": {
-    "title_main": "Want to",
-    "title_highlight": "Contact?",
-    "description": "If you have a cool idea and want a friend for development. Feel free to contact me!",
-    "button": "Contact Me"
+    "title": "Want to contact?",
+    "description": "If you have a cool idea and want a friend for development, feel free to contact me!",
+    "button": "Email me",
+    "copy_email": "Copy email",
+    "copied": "Copied",
+    "or_find_me": "Also on"
+  },
+  "footer": {
+    "made_with": "Made with",
+    "love": "love",
+    "source": "Source code"
+  },
+  "archive": {
+    "back": "Back to Home",
+    "title": "Archive",
+    "empty": "Nothing here yet."
   }
 }
